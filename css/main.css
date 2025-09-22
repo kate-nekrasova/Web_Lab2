@@ -1,0 +1,15 @@
+body{
+    background-color: lightgrey;
+    color: rgb(57, 57, 57);
+}
+
+a{
+
+    color:brown;
+}
+
+h1, 
+h2, 
+h3{
+text-align: center;
+}

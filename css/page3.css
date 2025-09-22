@@ -1,0 +1,20 @@
+@import url("main.css");
+
+body{
+    background-image: url("../img/zigomiceti1.jpg");
+    background-size: cover;
+}
+
+
+
+.img_left{
+    float: left;
+}
+
+.img_central{
+    margin: 30px;
+}
+
+.img_right{
+    float: right;
+}
