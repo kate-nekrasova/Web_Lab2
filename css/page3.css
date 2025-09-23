@@ -5,14 +5,12 @@ body{
     background-size: cover;
 }
 
-
+img{
+    margin: 30px;
+}
 
 .img_left{
     float: left;
-}
-
-.img_central{
-    margin: 30px;
 }
 
 .img_right{
